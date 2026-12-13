@@ -1,0 +1,1 @@
+{"mode": "cue", "weights": "auto", "cue_dir": "data/hsc/test_cue", "clean_dir": "data/hyg/test", "cues": "data/hsc/cues.json", "out": "out/xab_cue", "max_targets": 150, "rand_max": 40}

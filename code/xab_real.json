@@ -1,0 +1,1 @@
+{"mode": "real", "weights": "runs/detect/runs/y11m/weights/best.pt", "data": "data/hyg", "out": "out/xab_real", "per_class": 30, "rand_max": 40}

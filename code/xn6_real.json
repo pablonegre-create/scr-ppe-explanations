@@ -1,0 +1,1 @@
+{"mode": "real", "weights": "runs/detect/runs/y11m/weights/best.pt", "data": "data/hyg", "out": "out/xn6_real", "per_class": 150, "max_images": 1500, "rand_per_class": 30, "examples_per_class": 4, "stab_max": 100}

@@ -1,0 +1,1 @@
+{"base": "x7_cb_texture.json", "src": "out/x7_cb_texture", "out": "out/xz_x7_cb_texture", "bn_data": "data/hyg/train/images", "bn_n": 64, "variants": ["bn"], "first_n": 50}

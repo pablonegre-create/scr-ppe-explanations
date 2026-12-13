@@ -1,0 +1,50 @@
+{
+ "train": {
+  "groups": 7254,
+  "images": 8424,
+  "boxes": {
+   "glove": 3247,
+   "goggles": 2971,
+   "helmet": 1051,
+   "mask": 204,
+   "no_glove": 4292,
+   "no_goggles": 2930,
+   "no_helmet": 896,
+   "no_mask": 468,
+   "no_shoes": 442,
+   "shoes": 544
+  }
+ },
+ "valid": {
+  "groups": 1554,
+  "images": 1781,
+  "boxes": {
+   "glove": 712,
+   "goggles": 626,
+   "helmet": 243,
+   "mask": 37,
+   "no_glove": 928,
+   "no_goggles": 569,
+   "no_helmet": 190,
+   "no_mask": 95,
+   "no_shoes": 77,
+   "shoes": 91
+  }
+ },
+ "test": {
+  "groups": 1555,
+  "images": 1773,
+  "boxes": {
+   "glove": 704,
+   "goggles": 587,
+   "helmet": 229,
+   "mask": 28,
+   "no_glove": 906,
+   "no_goggles": 593,
+   "no_helmet": 210,
+   "no_mask": 98,
+   "no_shoes": 87,
+   "shoes": 120
+  }
+ }
+}

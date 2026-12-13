@@ -1,0 +1,1 @@
+{"base": "x7_rtd_cue.json", "src": "out/x7_rtd_cue", "out": "out/xz_x7_rtd_cue", "bn_data": "data/hyg/train/images", "bn_n": 64, "variants": ["bn"]}

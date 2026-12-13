@@ -1,0 +1,1 @@
+{"base": "x7_ppe_real.json", "src": "out/x7_ppe_real", "out": "out/xz_x7_ppe_real", "bn_data": "data/ppe2/train/images", "bn_n": 64, "variants": ["bn"]}

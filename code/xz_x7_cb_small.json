@@ -1,0 +1,1 @@
+{"base": "x7_cb_small.json", "src": "out/x7_cb_small", "out": "out/xz_x7_cb_small", "bn_data": "data/hyg/train/images", "bn_n": 64, "variants": ["bn"], "first_n": 50}

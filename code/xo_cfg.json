@@ -1,0 +1,1 @@
+{"weights": "runs/detect/runs/y11m/weights/best.pt", "data": "data/hyg", "out": "out/xo", "per_class": 150, "max_images": 1500}
